@@ -11,4 +11,5 @@ screenshots/.orig/
 
 # OS cruft
 .DS_Store
+._*
 Thumbs.db
