@@ -65,37 +65,44 @@
   <releases>
     <release version="1.2.7" date="2026-12-11">
       <description>
-        <p>Fixes settings that were not saved between sessions, plus fill image display behind scaled media</p>
+        <ul>
+          <li>Improved settings management</li>
+          <li>The fill image now shows behind media that does not fill the screen</li>
+        </ul>
       </description>
     </release>
     <release version="1.1.6" date="2026-10-13">
       <description>
-        <p>WebP image support, fixes greyscale video playback, performance improvements</p>
+        <ul>
+          <li>WebP image support</li>
+          <li>Greyscale video plays correctly</li>
+          <li>Performance improvements</li>
+        </ul>
       </description>
     </release>
     <release version="1.1.5" date="2026-09-17">
       <description>
-        <p>Bug fixes and stability improvements.</p>
+        <p>Bug fixes and performance improvements.</p>
       </description>
     </release>
     <release version="1.1.1" date="2026-09-11">
       <description>
-        <p>Fixes for settings and startup.</p>
+        <p>Settings and startup improvements.</p>
         <ul>
-          <li>Settings are no longer reset when updating to a newer version</li>
-          <li>Fixed a hang on startup when a text bar had no text source set</li>
-          <li>Added automatic recovery if the app fails to start twice in a row</li>
+          <li>Settings are kept when updating to a newer version</li>
+          <li>More reliable startup</li>
+          <li>Adds automatic startup recovery</li>
         </ul>
       </description>
     </release>
     <release version="1.1.0" date="2026-09-10">
       <description>
-        <p>Performance improvements and bug fixes.</p>
+        <p>Bug fixes and performance improvements.</p>
       </description>
     </release>
-    <release version="1.0.0" date="2026-07-21">
+    <release version="1.0.0" date="2026-05-21">
       <description>
-        <p>Initial Flatpak release.</p>
+        <p>First public release, as a download for Raspberry Pi.</p>
       </description>
     </release>
   </releases>
